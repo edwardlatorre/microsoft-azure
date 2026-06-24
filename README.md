@@ -13,3 +13,13 @@ Topics Covered
 ## Purpose
 
 This repository serves as a study reference and learning journal as I continue developing skills in cloud technologies, security operations, identity management, and cybersecurity.
+
+
+
+## License
+
+These notes are licensed under the Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) License.
+
+You are welcome to use and share these notes for learning purposes with proper attribution. Commercial use is not permitted.
+
+https://creativecommons.org/licenses/by-nc/4.0/
