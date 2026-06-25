@@ -1,8 +1,8 @@
 # 4. Domain 2: Describe Azure Architecture and Services
 
-4.1 Exam AZ-900: Microsoft Azure Fundamentals
+## 4.1 Exam AZ-900: Microsoft Azure Fundamentals
 
-Module 2: Describe Azure Architectures and Services
+**Module 2: Describe Azure Architectures and Services**
 
 Lesson 4: Describe the core architectural components of Azure
 Lesson 5: Describe Azure compute and networking services
