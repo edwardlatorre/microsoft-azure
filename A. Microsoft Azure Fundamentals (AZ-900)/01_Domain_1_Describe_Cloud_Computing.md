@@ -7,9 +7,12 @@
 * The video includes a thought experiment to practice deciding which cloud type and service fits specific scenarios.
 
 **1.2 Learning Objectives**
-* It defines cloud computing and explains the shared responsibility model, which clarifies how responsibilities are divided between cloud providers and users.
-* It describes the three main cloud models: public, private, and hybrid, along with their benefits and drawbacks.
-* It introduces the consumption-based model, showing how cloud services are paid for based on usage.
+* Define cloud computing.
+* Describe the shared responsibility model.
+* Define cloud models, including public, private, and hybrid.
+* Identify appropriate use cases for each cloud model.
+* Describe the consumption-based model.
+* Compare cloud pricing models.
 
 **1.3 Define cloud computing**
 * Cloud computing isn't just about having multiple computers connected; it's a complex concept involving many components working together.
